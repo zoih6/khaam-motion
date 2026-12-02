@@ -5,10 +5,11 @@
 ## Where it can run
 | Host | What works |
 |---|---|
+| **Any agent that can read `SKILL.md`** | Agent-agnostic planning, scripting, direction and review. Full rendering needs an authorized local or remote environment with access to project files and compatible tools. |
 | **Claude Code** (desktop app Code tab, terminal, IDE) | Everything: planning, design, local rendering to MP4, audio, fonts. **Recommended.** |
 | Claude app chat with the uploaded skill | Planning, scripts, storyboards, style choice and review of uploaded material. Rendering runs only in the app's remote sandbox, with its own limits; it cannot reach the user's local drive. |
 
-Claude Code requires a paid Claude plan (Pro or higher) or an API account.
+Claude Code's account requirements depend on the plan or API route selected. Other agents may use the skill without Claude; their own tools and account limits apply.
 
 ## Claude app: upload as a custom skill
 1. Code execution must be enabled (the app's custom-skill feature requires it).

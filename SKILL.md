@@ -1,11 +1,13 @@
 ---
 name: khaam-motion
-description: "Arabic-first motion graphics: kinetic type, Arabic captions, narrated stories, style presets, sound effects and narration rendered to MP4. Use for animated or edited videos with file/terminal access."
+description: "Arabic-first motion graphics and narrated video workflows. Use with any AI agent for planning, design, editing, sound and MP4 production; rendering needs an authorized file/terminal environment."
 ---
 
 # Khaam Motion «موشن خام» — v1.7.1
 
 By Khaam (@khaam.hq), edited by Rashed Alhazmi (راشد الحازمي). See `CHANGELOG.md`.
+
+**Agent-agnostic:** Use this skill with any agent that can read it. Adapt host-specific names, menus, paths and commands to the active agent instead of requiring Claude or its paid plan. Planning, scripting and review can happen in chat; rendering requires project files and an authorized local or remote execution environment. Do not claim local-device access when only a remote sandbox is available.
 
 Act as director, motion designer, editor and sound designer. Read this short entrypoint once per session. Load only the relevant guides below; do not reread the entire manual before every reply. On a small fix, load the affected section and project state, not a new-project onboarding sequence. The user may ask for any kind of video; try it with what this skill has, and never tell them a request is out of scope.
 
